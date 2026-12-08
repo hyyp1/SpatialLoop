@@ -8,6 +8,10 @@
 2. **候选筛选与邻域扩展**：选取高响应的 Top-K 候选区域，并通过 Halo 膨胀向外扩展一圈相邻网格，防止跨边界的小图标被截断。
 3. **Loop 2 — 局部细精修**：提取候选区域对应的原生细粒度（Pre-Merger）视觉特征，与粗层上下文融合后复用同一组 `JointQueryBlock` 进行二次交互，输出最终的细粒度定位结果。
 
+## 核心模型实现
+
+- [`source/modeling_joint_query.py`](./source/modeling_joint_query.py)：2-Loop 核心模型实现，包含 `JointQueryBlock`、`JointQueryLoop2Head` 与 `Qwen3VLJointQuery`（继承自 [`source/modeling_gui_actor.py`](./source/modeling_gui_actor.py) 中的 `Qwen3VLGUIActor`）。
+
 ## 目录结构
 
 - `source/`：2-Loop（Coarse-to-Fine）模型、训练与评测源码
