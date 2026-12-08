@@ -1,0 +1,9 @@
+# Core runtime dependencies (verified on Python 3.12, PyTorch 2.8.0 BF16 + SDPA)
+# Install PyTorch matching your CUDA or ROCm driver first, e.g. torch>=2.6.0
+transformers>=5.3.0
+accelerate>=1.2.0
+safetensors>=0.4.5
+Pillow>=10.4.0
+pyarrow>=17.0.0
+huggingface_hub>=0.26.0
+swanlab>=0.5.0

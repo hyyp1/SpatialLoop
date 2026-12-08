@@ -1,0 +1,20 @@
+{
+  "stage": "warmup",
+  "initialization": "/scratch/gui_grounding/ckpt/Query1-B16-Warmup-step89451",
+  "data": "/scratch/gui_grounding/data_highres/sqlite",
+  "original_conversation_examples": 164154,
+  "epochs": 3,
+  "steps_per_epoch": 5130,
+  "full_epoch_optimizer_steps": 15390,
+  "resume_step": 0,
+  "world_size": 16,
+  "batch_per_gpu": 1,
+  "gradient_accumulation_steps": 2,
+  "effective_batch": 32,
+  "learning_rate": 5e-05,
+  "head_learning_rate": 5e-05,
+  "lr_scheduler": "cosine",
+  "warmup_steps": 462,
+  "latent_tokens": 1,
+  "actor_implementation": "joint_query_loop2_14x14_query1"
+}

@@ -1,0 +1,16 @@
+__pycache__/
+*.py[cod]
+*.so
+.DS_Store
+*.log
+*.safetensors
+*.pt
+*.pth
+*.bin
+*.ckpt
+*.sqlite
+*.sqlite3
+data/
+data_highres/
+warmup_ckpt/
+resume_step1000_ckpt/

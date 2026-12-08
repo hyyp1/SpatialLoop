@@ -1,0 +1,105 @@
+{
+  "action_token": "<action_query>",
+  "action_token_id": 151672,
+  "action_token_ids": [
+    151672
+  ],
+  "action_token_initialization": "mean original tokenizer vocabulary embedding; only added rows train during warmup",
+  "action_tokens": [
+    "<action_query>"
+  ],
+  "actor_dropout": 0.0,
+  "actor_implementation": "joint_query_loop2_14x14_query1",
+  "actor_num_heads": 8,
+  "architectures": [
+    "Qwen3VLJointQuery"
+  ],
+  "decoder_initialization": "copy last two pretrained vision blocks",
+  "decoder_type": "joint_query_v2_loop2_14x14",
+  "dtype": "float32",
+  "eos_token_id": [
+    151661
+  ],
+  "feature": "loop1: 28x28 post-merger; loop2: top3+halo 14x14 pre-merger shared decoder",
+  "image_token_id": 151655,
+  "latent_token_ids": [
+    151672
+  ],
+  "latent_token_sequence": [
+    "<action_query>"
+  ],
+  "latent_tokens": 1,
+  "lm_loss_weight": 0.0,
+  "model_type": "qwen3_vl",
+  "new_token_ids": [
+    151669,
+    151670,
+    151671,
+    151672
+  ],
+  "pointer_end_token_id": 151671,
+  "pointer_grid_stride": 1,
+  "pointer_loss_weight": 1.0,
+  "pointer_start_token_id": 151670,
+  "query_aggregation": "mean_patch_logits",
+  "query_interface": "one_causal_llm_latent_projected_to_one_query",
+  "text_config": {
+    "attention_bias": false,
+    "attention_dropout": 0.0,
+    "bos_token_id": 151643,
+    "dtype": "float32",
+    "eos_token_id": 151645,
+    "head_dim": 128,
+    "hidden_act": "silu",
+    "hidden_size": 2048,
+    "initializer_range": 0.02,
+    "intermediate_size": 6144,
+    "max_position_embeddings": 262144,
+    "model_type": "qwen3_vl_text",
+    "num_attention_heads": 16,
+    "num_hidden_layers": 28,
+    "num_key_value_heads": 8,
+    "pad_token_id": null,
+    "rms_norm_eps": 1e-06,
+    "rope_parameters": {
+      "mrope_interleaved": true,
+      "mrope_section": [
+        24,
+        20,
+        20
+      ],
+      "rope_theta": 5000000,
+      "rope_type": "default"
+    },
+    "tie_word_embeddings": true,
+    "use_cache": true,
+    "vocab_size": 151936
+  },
+  "tie_word_embeddings": true,
+  "transformers_version": "5.10.4",
+  "use_cache": false,
+  "video_token_id": 151656,
+  "vision_config": {
+    "deepstack_visual_indexes": [
+      5,
+      11,
+      17
+    ],
+    "depth": 24,
+    "dtype": "float32",
+    "hidden_act": "gelu_pytorch_tanh",
+    "hidden_size": 1024,
+    "in_channels": 3,
+    "initializer_range": 0.02,
+    "intermediate_size": 4096,
+    "model_type": "qwen3_vl_vision",
+    "num_heads": 16,
+    "num_position_embeddings": 2304,
+    "out_hidden_size": 2048,
+    "patch_size": 16,
+    "spatial_merge_size": 2,
+    "temporal_patch_size": 2
+  },
+  "vision_end_token_id": 151653,
+  "vision_start_token_id": 151652
+}
